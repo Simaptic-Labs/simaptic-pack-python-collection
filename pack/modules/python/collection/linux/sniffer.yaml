@@ -27,10 +27,6 @@ min_language_version: '2.6'
 comments:
   - 'For full comments and code: https://gist.github.com/killswitch-GUI/314e79581f2619a18d94c81d53e5466f'
 options:
-  - name: Agent
-    description: Agent to run sniffer on.
-    required: true
-    value: ''
   - name: IpFilter
     description: Set IP to filter on (dst & src).
     required: false

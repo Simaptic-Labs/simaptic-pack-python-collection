@@ -24,10 +24,6 @@ min_language_version: '2.6'
 comments:
   - http://iharder.sourceforge.net/current/macosx/imagesnap/
 options:
-  - name: Agent
-    description: Agent to execute module on.
-    required: true
-    value: ''
   - name: TempDir
     description: Temporary directory to drop the ImageSnap binary and picture.
     required: true

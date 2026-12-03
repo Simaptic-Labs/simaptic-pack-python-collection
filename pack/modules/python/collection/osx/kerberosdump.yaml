@@ -27,11 +27,7 @@ language: python
 min_language_version: '2.6'
 comments:
   - Thanks to @gentilkiwi for pointing this out!
-options:
-  - name: Agent
-    description: Agent to grab a tickets from.
-    required: true
-    value: ''
+options: []
 script: |-
   import subprocess
   kerbdump = \"""

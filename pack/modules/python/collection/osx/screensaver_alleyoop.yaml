@@ -37,10 +37,6 @@ comments:
   - https://github.com/fuzzynop/FiveOnceInYourLife
   - https://github.com/enigma0x3/Invoke-LoginPrompt
 options:
-  - name: Agent
-    description: Agent to execute module on.
-    required: true
-    value: ''
   - name: ExitCount
     description: 'Exit Screensaver after # of attempts'
     required: true

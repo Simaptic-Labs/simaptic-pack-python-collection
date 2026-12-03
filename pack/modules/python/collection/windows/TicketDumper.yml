@@ -26,9 +26,5 @@ min_language_version: '3'
 comments:
   - https://github.com/Hubbl3/IronOffense
   - https://gitlab.com/KevinJClark/csharptoolbox/-/blob/master/Kex.cs?ref_type=heads
-options:
-  - name: Agent
-    description: Agent to execute module on.
-    required: true
-    value: ''
+options: []
 script_path: python/collection/TicketDumper.py

@@ -29,10 +29,6 @@ min_language_version: '2.6'
 comments:
   - https://github.com/fuzzynop/FiveOnceInYourLife
 options:
-  - name: Agent
-    description: Agent to execute module on.
-    required: true
-    value: ''
   - name: AppName
     description: The name of the application to launch.
     required: true

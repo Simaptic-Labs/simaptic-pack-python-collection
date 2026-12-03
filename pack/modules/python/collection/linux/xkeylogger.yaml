@@ -30,11 +30,7 @@ language: python
 min_language_version: '2.6'
 comments:
   - WIP, might miss some keys, can't kill agent sometimes
-options:
-  - name: Agent
-    description: Agent to keylog.
-    required: true
-    value: ''
+options: []
 script: |-
   # -*- coding: utf-8 -*-
   # inspired from https://github.com/amoffat/pykeylogger

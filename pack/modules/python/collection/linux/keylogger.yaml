@@ -29,10 +29,6 @@ min_language_version: '2.6'
 comments:
   - https://github.com/amoffat/pykeylogger
 options:
-  - name: Agent
-    description: Agent to keylog.
-    required: true
-    value: ''
   - name: LogFile
     description: Text file to log keystrokes out to.
     required: true

@@ -26,10 +26,6 @@ min_language_version: '2.6'
 comments:
   - https://gist.github.com/dropmeaword/9372cbeb29e8390521c2
 options:
-  - name: Agent
-    description: Agent to keylog.
-    required: true
-    value: ''
   - name: Number
     description: Number of URLs to return.
     required: true

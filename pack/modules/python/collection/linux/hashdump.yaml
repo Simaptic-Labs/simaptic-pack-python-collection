@@ -25,11 +25,7 @@ opsec_safe: true
 language: python
 min_language_version: '3.6'
 comments: []
-options:
-  - name: Agent
-    description: Agent to execute module on.
-    required: true
-    value: ''
+options: []
 script: |-
   import time;
   f2 = open("/etc/shadow")

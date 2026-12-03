@@ -22,11 +22,7 @@ opsec_safe: false
 language: python
 min_language_version: '3.6'
 comments: []
-options:
-  - name: Agent
-    description: Agent to execute module on.
-    required: true
-    value: ''
+options: []
 script: |-
   try:
       import Quartz

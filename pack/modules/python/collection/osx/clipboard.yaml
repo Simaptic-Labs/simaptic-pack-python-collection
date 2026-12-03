@@ -26,10 +26,6 @@ min_language_version: '2.6'
 comments:
   - ''
 options:
-  - name: Agent
-    description: Agent to grab clipboard from.
-    required: true
-    value: ''
   - name: OutFile
     description: Optional file to save the clipboard output to.
     required: false

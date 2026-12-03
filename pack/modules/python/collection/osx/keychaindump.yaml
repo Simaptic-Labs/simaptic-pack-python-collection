@@ -28,10 +28,6 @@ min_language_version: '2.6'
 comments:
   - https://github.com/juuso/keychaindump
 options:
-  - name: Agent
-    description: Agent to execute module on.
-    required: true
-    value: ''
   - name: TempDir
     description: Temporary directory to drop the keychaindump binary.
     required: true

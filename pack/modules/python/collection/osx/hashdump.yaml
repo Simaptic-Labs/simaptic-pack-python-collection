@@ -26,11 +26,7 @@ language: python
 min_language_version: '2.6'
 comments:
   - http://apple.stackexchange.com/questions/186893/os-x-10-9-where-are-password-hashes-stored
-options:
-  - name: Agent
-    description: Agent to execute module on.
-    required: true
-    value: ''
+options: []
 script: |-
   import os
   import base64

@@ -32,10 +32,6 @@ min_language_version: '2.6'
 comments:
   - https://github.com/gojhonny/metasploit-framework/blob/master/modules/post/osx/capture/keylog_recorder.rb
 options:
-  - name: Agent
-    description: Agent to keylog.
-    required: true
-    value: ''
   - name: LogFile
     description: Text file to log keystrokes out to.
     required: true

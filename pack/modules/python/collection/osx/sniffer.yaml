@@ -30,10 +30,6 @@ min_language_version: '2.6'
 comments:
   - Using libpcap.dylib we can perform full pcap on a remote host.
 options:
-  - name: Agent
-    description: Agent to run from.
-    required: true
-    value: ''
   - name: CaptureInterface
     description: Set interface name ie. en0 (Auto resolve by default)
     required: false

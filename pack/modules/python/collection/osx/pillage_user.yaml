@@ -29,10 +29,6 @@ min_language_version: '2.6'
 comments:
   - https://davidkoepi.wordpress.com/2013/07/06/macforensics5/
 options:
-  - name: Agent
-    description: Agent to execute module on.
-    required: true
-    value: ''
   - name: Sleep
     description: Sleep the agent's normal interval between downloads, otherwise use
       one blast.

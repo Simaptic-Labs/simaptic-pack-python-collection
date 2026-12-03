@@ -31,10 +31,6 @@ min_language_version: '2.6'
 comments:
   - https://github.com/n0fate/chainbreaker
 options:
-  - name: Agent
-    description: Agent to execute module on.
-    required: true
-    value: ''
   - name: KeyChain
     description: Manual location of keychain to decrypt, otherwise default.
     required: true

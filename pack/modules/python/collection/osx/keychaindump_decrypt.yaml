@@ -28,10 +28,6 @@ min_language_version: '2.6'
 comments:
   - ''
 options:
-  - name: Agent
-    description: Agent to execute module on.
-    required: true
-    value: ''
   - name: OutFile
     description: File to output AppleScript to, otherwise displayed on the screen.
     required: false

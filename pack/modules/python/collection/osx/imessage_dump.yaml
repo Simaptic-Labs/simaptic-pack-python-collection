@@ -31,10 +31,6 @@ comments:
   - Using SQLite3 iMessage has a decent standard to correlate users to messages and
     isnt encrypted.
 options:
-  - name: Agent
-    description: Agent to run from.
-    required: true
-    value: ''
   - name: Messages
     description: The number of messages to enumerate from most recent.
     required: true
