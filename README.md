@@ -1,4 +1,4 @@
-# empire-pack-python-collection
+# simaptic-pack-python-collection
 
 Python collection modules
 
